@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b241b">
+  <title>Para mi amorcito Eilin ❤️</title>
+  <style>
+      :root {
+      --forest: #0b241b;
+      --forest-light: #173d2d;
+      --gold: #f2d58b;
+      --cream: #fff7e9;
+      --red: #a92e42;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-width: 280px;
+      min-height: 100vh;
+      color: var(--cream);
+      font-family: Georgia, "Times New Roman", serif;
+      background:
+        radial-gradient(ellipse at 50% 0%, #28543b 0%, #102e22 45%, #06150f 100%);
+      overflow-x: hidden;
+    }
+
+    .snow {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 5;
+    }
+    .flake {
+      position: absolute;
+      top: -20px;
+      color: white;
+      opacity: .8;
+      animation: snow-fall linear infinite;
+      text-shadow: 0 0 8px white;
+    }
+    @keyframes snow-fall {
+      to { transform: translate3d(30px, 110vh, 0) rotate(360deg); }
+    }
+
+    .page {
+      width: 100%;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 18px 14px 38px;
+      position: relative;
+      z-index: 1;
+    }
+    .intro {
+      min-height: 88svh;
+      min-height: 88vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 26px 8px;
+    }
+    .eyebrow {
+      color: var(--gold);
+      font: 10px/1.5 Arial, sans-serif;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+    }
+    h1 {
+      color: var(--gold);
+      font-size: clamp(2.35rem, 11vw, 4.75rem);
+      font-weight: normal;
+      line-height: 1.06;
+      margin: 12px 0;
+      text-shadow: 0 4px 28px #e9c56b44;
+    }
+    .intro p {
+      max-width: 560px;
+      line-height: 1.65;
+      font-size: clamp(1rem, 4.2vw, 1.25rem);
+      padding: 0 5px;
+    }
+
+    .gift-button {
+      border: 0;
+      background: transparent;
+      color: inherit;
+      cursor: pointer;
+      margin: 18px 0 6px;
+      padding: 14px;
+      min-width: 150px;
+      min-height: 150px;
+      display: grid;
+      place-items: center;
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
+      transition: transform .25s ease;
+    }
+    .gift-button:focus-visible,
+    .music-control:focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 5px;
+    }
+    .gift-button:active { transform: scale(.96); }
+    .gift-icon {
+      display: block;
+      font-size: clamp(6.5rem, 25vw, 9rem);
+      filter: drop-shadow(0 12px 20px #0008);
+      animation: gift-float 2.5s ease-in-out infinite;
+    }
+    @keyframes gift-float {
+      0%, 100% { transform: translateY(0) rotate(-2deg); }
+      50% { transform: translateY(-9px) rotate(2deg); }
+    }
+    .tap-hint {
+      color: #e9d9b5;
+      font: 12px/1.5 Arial, sans-serif;
+      padding: 0 10px;
+    }
+
+    .card {
+      width: 100%;
+      margin: 14px auto 0;
+      padding: 25px 17px;
+      border: 1px solid #e5c77b66;
+      border-radius: 20px;
+      background: #fffaf00d;
+      box-shadow: 0 15px 55px #0003;
+      text-align: center;
+      backdrop-filter: blur(7px);
+      -webkit-backdrop-filter: blur(7px);
+    }
+    .hidden { display: none; }
+    .show { animation: reveal .9s ease both; }
+    @keyframes reveal {
+      from { opacity: 0; transform: translateY(22px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    h2 {
+      color: var(--gold);
+      font-size: clamp(1.7rem, 7vw, 2.5rem);
+      font-weight: normal;
+      line-height: 1.2;
+      margin: 0 0 18px;
+    }
+    .couple-photo {
+      display: block;
+      width: min(100%, 420px);
+      max-height: 62vh;
+      object-fit: cover;
+      aspect-ratio: 4 / 5;
+      margin: 0 auto 22px;
+      border: 4px solid #f3dfad;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px #0005;
+      background: #173d2d;
+    }
+    .photo-note {
+      font: 12px/1.5 Arial, sans-serif;
+      color: #dfd1b5;
+      margin: -10px 0 22px;
+    }
+    .letter {
+      color: #fff7e9;
+      font-size: clamp(1rem, 4.2vw, 1.2rem);
+      line-height: 1.85;
+      white-space: pre-line;
+      text-align: left;
+      overflow-wrap: anywhere;
+    }
+    .signature {
+      color: var(--gold);
+      font-size: 1.15rem;
+      line-height: 1.6;
+      text-align: right;
+      margin-top: 20px;
+    }
+    .music-control {
+      margin-top: 22px;
+      min-height: 46px;
+      border: 1px solid #e7ce8c;
+      border-radius: 999px;
+      padding: 12px 18px;
+      color: white;
+      background: #ffffff12;
+      font-size: 14px;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+    footer {
+      text-align: center;
+      color: #e7d6ad;
+      line-height: 1.7;
+      font-size: 13px;
+      padding: 32px 8px 10px;
+    }
+
+    @media (min-width: 600px) {
+      .page { padding: 26px 22px 50px; }
+      .intro { min-height: 90vh; padding: 32px 16px; }
+      .eyebrow { font-size: 11px; letter-spacing: 4px; }
+      .card { padding: 34px 28px; border-radius: 24px; }
+      .couple-photo { border-width: 5px; border-radius: 18px; }
+      footer { font-size: 14px; }
+    }
+
+    @media (min-width: 900px) {
+      .page { padding-top: 30px; }
+      .intro { min-height: 92vh; }
+      .card { padding: 42px; }
+      .gift-button:hover { transform: translateY(-7px) scale(1.04); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="snow" id="snow" aria-hidden="true"></div>
+
+  <main class="page">
+    <section class="intro">
+      <div class="eyebrow">Una pequeña sorpresa de Navidad</div>
+      <div style="font-size:65px; margin:15px 0">🎄</div>
+      <h1>Para mi<br>amorcito ❤️</h1>
+      <p>Hay regalos que se envuelven con papel…<br>y otros que se preparan con el corazón. ❤️</p>
+
+      <button class="gift-button" id="openGift" aria-label="Abrir regalo">
+        <span class="gift-icon">🎁</span>
+      </button>
+      <div class="tap-hint">✨ Toca el regalito para descubrir tu sorpresa ✨</div>
+    </section>
+
+    <section class="card hidden" id="loveLetter">
+      <div style="font-size:42px; margin-bottom:12px">💌</div>
+      <h2>Una cartita para ti</h2>
+
+      <img class="couple-photo" src="assets/foto-eilin.jpg" alt="Una foto de nosotros"
+           onerror="this.style.display='none'; document.getElementById('photoHelp').style.display='block';">
+      <p class="photo-note" id="photoHelp" style="display:none">
+        (Si no ves la foto, asegúrate de que el archivo <strong>foto-eilin.jpg</strong> esté en la carpeta <strong>assets</strong>.)
+      </p>
+
+     
+      <div class="letter">Mi hermosa Eilin ❤️
+
+Hoy quiero dedicarte unas palabras especiales, porque en estas fechas tan bonitas no podía dejar pasar la oportunidad de recordarte lo mucho que significas para mí. Quizás no encuentre las palabras perfectas para expresar todo lo que llevo dentro, pero quiero intentarlo, porque mereces saber lo bonito que es tenerte presente en mi vida.
+
+A veces me pongo a pensar en todas las cosas que pueden pasar en la vida, en cómo el tiempo transcurre, en cómo conocemos personas que, sin darnos cuenta, terminan ocupando un lugar muy especial en nuestro corazón. Y entre tantas casualidades bonitas, estás tú. Esa niña que tiene una manera tan especial de hacerme sonreír, que con una palabra puede alegrarme el día y que, incluso sin proponérselo, logra despertar en mí sentimientos que no siempre sé cómo explicar.
+
+No sabes cuánto me gusta saber de ti, escuchar tu voz, leer tus mensajitos y encontrar cualquier pequeño motivo para sonreír pensando en ti. Son esos pequeños detalles los que hacen que alguien se vuelva importante. Porque al final, no se trata de grandes regalos ni de momentos extraordinarios, sino de esas cositas sencillas que llegan al corazón y se quedan guardadas allí.
+
+Esta Navidad quiero desearte mucho más que felicidad. Quiero que tengas tranquilidad en tu corazón, que nunca te falten fuerzas para seguir adelante, que cada uno de tus sueños encuentre su camino y que la vida te sorprenda con cosas tan bonitas como las que mereces. Deseo que sonrías muchísimo, que tengas motivos para sentirte orgullosa de ti misma y que nunca olvides lo maravillosa que eres.
+
+También quiero agradecerte por cada instante, por cada conversación, por las risas, por tus palabras y por esos momentos que quizás para ti sean pequeños, pero que para mí tienen un significado especial. Tal vez no siempre sepa demostrarte todo lo que siento, y quizás a veces me falten palabras, pero eso no significa que no haya un cariño enorme detrás de cada pensamiento que tengo hacia ti.
+
+Si pudiera darte un regalo que durara para siempre, te regalaría la posibilidad de verte a través de mis ojos, para que pudieras descubrir lo especial que eres y entender por qué te tengo tanto cariño. Te regalaría un poquito de la felicidad que me produce saber de ti y la seguridad de que siempre habrá alguien deseándote cosas bonitas de corazón.
+
+No sé qué nos tenga preparado el futuro ni cuántas Navidades nos falten por vivir, pero sí sé que hoy quiero aprovechar esta para recordarte que eres alguien muy especial para mí. Y aunque estas palabras no puedan abrazarte, espero que al leerlas puedas sentir todo el cariño con el que las escribí.
+
+Mi deseo más bonito es que nunca se apague esa sonrisa tuya, que la vida sea amable contigo y que, aun cuando las cosas no salgan como esperas, encuentres razones para seguir creyendo en los días bonitos.
+
+Feliz Navidad, mi amorcito. ❤️
+
+Que esta noche esté llena de magia, que tu corazón esté tranquilo y que recibas todo ese amor bonito que mereces.
+
+Y si hay algo que quiero que recuerdes después de leer esta carta, es que entre tantas personas que existen en este mundo, me siento muy afortunado de haberte conocido y de poder dedicarte estas palabras.
+
+Te quiero muchísimo, mi niña hermosa. Que nunca te falten motivos para sonreír. ❤️</div>
+
+      <div class="signature">Con mucho cariño,<br>tu amor ❤️</div>
+
+      <button class="music-control" id="musicToggle">♫ Pausar música</button>
+    </section>
+
+    <footer>Hecho con cariño para mi Eilin 💖· Navidad 2026 🎄</footer>
+  </main>
+
+  
+  <audio id="romanticMusic" src="assets/musica.mp3" loop preload="auto"></audio>
+
+  <script>
+    const snow = document.getElementById("snow");
+    for (let i = 0; i < 65; i++) {
+      const flake = document.createElement("span");
+      flake.className = "flake";
+      flake.textContent = Math.random() > 0.5 ? "❄" : "·";
+      flake.style.left = Math.random() * 100 + "%";
+      flake.style.fontSize = (8 + Math.random() * 13) + "px";
+      flake.style.animationDuration = (7 + Math.random() * 13) + "s";
+      flake.style.animationDelay = (-Math.random() * 18) + "s";
+      snow.appendChild(flake);
+    }
+
+    const gift = document.getElementById("openGift");
+    const letter = document.getElementById("loveLetter");
+    const music = document.getElementById("romanticMusic");
+    const musicToggle = document.getElementById("musicToggle");
+
+    gift.addEventListener("click", async () => {
+      letter.classList.remove("hidden");
+      letter.classList.add("show");
+      gift.disabled = true;
+      gift.querySelector(".gift-icon").textContent = "💝";
+      document.querySelector(".tap-hint").textContent = "Tu sorpresa está aquí, amorcito ❤️";
+
+      try {
+        await music.play();
+        musicToggle.textContent = "♫ Pausar música";
+      } catch (error) {
+        musicToggle.textContent = "♫ Tocar para escuchar música";
+      }
+
+      setTimeout(() => letter.scrollIntoView({ behavior: "smooth", block: "start" }), 150);
+    });
+
+    musicToggle.addEventListener("click", async () => {
+      if (music.paused) {
+        try {
+          await music.play();
+          musicToggle.textContent = "♫ Pausar música";
+        } catch (error) {
+          musicToggle.textContent = "No se pudo reproducir el MP3";
+        }
+      } else {
+        music.pause();
+        musicToggle.textContent = "♫ Reproducir música";
+      }
+    });
+  </script>
+</body>
+</html>
